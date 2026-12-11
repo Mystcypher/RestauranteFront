@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="author" content="Brayan Oliveira Gomes">
+    <meta name="description" content="Página sobre o restaurante Komorebi.">
+    <meta name=" keywords" content="HTML, CSS, Filmes, cinema">
+    <title>Komorebi</title>
+    <link rel="stylesheet" href="./src/styles/style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;700&family=Noto+Serif:wght@400;700&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- ------------ Cabeçalho ------------ -->
+    <header>
+        <span class="logo">Komorebi</span>
+        <nav>
+            <ul class="menu">
+                <li><a href="">Cardápio</a></li>
+                <li><a href="">Sobre</a></li>
+                <li><a href="" class="btnPrimary">Reservar</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <div class="line-full"></div>
+
+    <!-- ----------- MAIN ------------ -->
+    <main>
+        <div class="main-content">
+            <h1>A pureza da culinária japonesa em cada detalhe</h1>
+            <p>Ingredientes sazonais, peixes frescos trazidos diariamente da costa e a precisão do balcão conduzido
+                pelo Mestre Kenji Sato.</p>
+            <p class="address">Rua Oscar Freire, 1420 — Jardins, São Paulo<br>Terça a Domingo • 17h às 23h30</p>
+            <a href="" class="btnPrimary">Reservar mesa</a>
+        </div>
+        <img src="./src/assets/images/sushi.svg" alt="Niguiris de atum em um prato preto">
+    </main>
+
+    <div class="line"></div>
+
+    <!-- -------- Cardápio --------- -->
+    <section class="section-menu">
+        <h2>Destaques do Cardápio</h2>
+        <div class="menu-container">
+            <div class="card-dish">
+                <img src="./src/assets/images/omakase.svg" alt="Menu Omakase 12 Tempos" loading="lazy">
+                <div class="dish-title">
+                    <h3>Menu Omakase 12 Tempos</h3>
+                    <span>R$ 480</span>
+                </div>
+                <p>Salmão selvagem defumado, vieiras grelhadas com trufas negras e uni de Hokkaido, servidos em
+                    sequência sazonal no balcão.</p>
+            </div>
+            <div class="card-dish">
+                <img src="./src/assets/images/combo.svg" alt="Combo Sashimi Especial" loading="lazy">
+                <div class="dish-title">
+                    <h3>Combo Sashimi Especial</h3>
+                    <span>R$ 290</span>
+                </div>
+                <p>Seleção de 18 fatias nobres de toro, robalo da costa com flor de sal e yuzu, e polvo cozido com ponzu
+                    artesanal.</p>
+            </div>
+        </div>
+    </section>
+
+    <div class="line"></div>
+
+    <!-- -------- Sobre --------- -->
+    <section class="section-about">
+        <h2>Sobre o Komorebi</h2>
+        <div class="about-text">
+            <p>No Komorebi, cada serviço nasce do respeito ao tempo e à origem dos ingredientes. Trabalhamos
+                exclusivamente com peixes frescos recebidos diariamente da costa e insumos sazonais selecionados para
+                preservar textura, temperatura e sabor naturais.</p>
+            <p>Sob a condução do Mestre Kenji Sato, o balcão de doze lugares privilegia o preparo artesanal e o corte
+                preciso, oferecendo uma experiência intimista onde técnica tradicional e hospitalidade caminham juntas.
+            </p>
+        </div>
+    </section>
+
+    <div class="line"></div>
+
+    <!-- -------- Avaliações --------- -->
+    <section class="section-reviews">
+        <h2>Avaliações de clientes</h2>
+        <div class="reviews-container">
+            <div class="card-review">
+                <div class="review-user">
+                    <div class="review-name">
+                        <img src="./src/assets/images/user01.svg" alt="Cary Huang" loading="lazy">
+                        <h3>Cary Huang</h3>
+                    </div>
+                    <img src="./src/assets/images/estrelas.svg" alt="5 estrelas" loading="lazy">
+                </div>
+                <p>"O sashimi de salmão tem uma proporção matematicamente perfeita e um frescor nota 9,4/10. Com um
+                    tempo médio de entrega de 4 minutos e 18 segundos, este restaurante definitivamente venceria a Ilha
+                    dos Sonhos sem nem precisar ir para o Cake at Stake!"</p>
+            </div>
+            <div class="card-review">
+                <div class="review-user">
+                    <div class="review-name">
+                        <img src="./src/assets/images/user02.svg" alt="Masahiro Sakurai" loading="lazy">
+                        <h3>Masahiro Sakurai</h3>
+                    </div>
+                    <img src="./src/assets/images/estrelas.svg" alt="5 estrelas" loading="lazy">
+                </div>
+                <p>"O balanço entre a acidez do arroz e o frescor do peixe tem um ajuste fino impecável — sem
+                    necessidade de nenhum patch de equilíbrio. Cada prato chega no frame exato, entregando uma
+                    experiência digna de um Smash Final!"</p>
+            </div>
+            <div class="card-review">
+                <div class="review-user">
+                    <div class="review-name">
+                        <img src="./src/assets/images/user03.svg" alt="Tomoyuki Tanaka" loading="lazy">
+                        <h3>Tomoyuki Tanaka</h3>
+                    </div>
+                    <img src="./src/assets/images/estrelas.svg" alt="5 estrelas" loading="lazy">
+                </div>
+                <p>"Um banquete de proporções colossais! O frescor do atum tem o impacto de um raio atômico e a execução
+                    de cada prato é uma verdadeira obra-prima do cinema gastronômico — digna de reinar absoluta como o
+                    Rei dos Monstros!"</p>
+            </div>
+        </div>
+    </section>
+
+    <div class="line-full"></div>
+
+    <!-- -------- Rodapé --------- -->
+    <footer>
+        <div>
+            <span class="logo">Komorebi</span>
+            <p>Rua Oscar Freire, 1420 — Jardins, São Paulo</p>
+        </div>
+        <div class="footer-right">
+            <p>Terça a Domingo • 17h às 23h30</p>
+            <p>© 2026 Komorebi. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+
+</body>
+
+</html>

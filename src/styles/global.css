@@ -1,0 +1,21 @@
+/* ------- RESET ------- */
+* {
+    margin: 0;
+    padding: 0;
+    border: none;
+    box-sizing: border-box;
+}
+
+/* ------- Variáveis ------- */
+:root {
+    --color-background: #131315;
+    --color-line: #222023;
+    --color-white: #e5e2e1;
+    --color-text: #aa8984;
+    --color-light: #e4beb9;
+    --color-red: #d32f2f;
+    --color-yellow: #FFBA43;
+
+    --font-title: "Noto Serif", serif;
+    --font-body: "Manrope", sans-serif;
+}

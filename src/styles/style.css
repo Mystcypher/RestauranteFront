@@ -1,0 +1,249 @@
+@import url("./global.css");
+
+body {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    background-color: var(--color-background);
+}
+
+/* Linhas que separam as partes da página */
+.line,
+.line-full {
+    height: 1px;
+    background-color: var(--color-line);
+}
+
+.line {
+    width: 1152px;
+}
+
+.line-full {
+    width: 100%;
+}
+
+/* --------------- HEADER --------------- */
+header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 1088px;
+    height: 80px;
+}
+
+.logo {
+    color: var(--color-white);
+    font-family: var(--font-title);
+    font-size: 20px;
+    font-weight: 700;
+    text-transform: uppercase;
+}
+
+.menu {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    list-style: none;
+}
+
+.menu li a {
+    color: var(--color-text);
+    font-family: var(--font-body);
+    font-size: 15px;
+    text-decoration: none;
+}
+
+.menu li .btnPrimary {
+    color: var(--color-white);
+    font-size: 14px;
+    padding: 10px 20px;
+}
+
+.btnPrimary {
+    color: var(--color-white);
+    background-color: var(--color-red);
+    font-family: var(--font-body);
+    font-size: 14px;
+    font-weight: 700;
+    text-decoration: none;
+    border-radius: 2px;
+}
+
+/* --------------- MAIN --------------- */
+main {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 1088px;
+    padding: 96px 0;
+}
+
+.main-content {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 28px;
+    width: 512px;
+}
+
+h1 {
+    color: var(--color-white);
+    font-family: var(--font-title);
+    font-size: 56px;
+    font-weight: 400;
+    line-height: 64px;
+}
+
+.main-content p,
+.about-text p {
+    color: var(--color-text);
+    font-family: var(--font-body);
+    font-size: 18px;
+    line-height: 28px;
+}
+
+.main-content .address {
+    color: var(--color-light);
+    font-size: 13px;
+    line-height: 24px;
+}
+
+.main-content .btnPrimary {
+    padding: 16px 32px;
+}
+
+main img {
+    width: 512px;
+}
+
+/* --------------- CARDÁPIO --------------- */
+.section-menu,
+.section-reviews {
+    display: flex;
+    flex-direction: column;
+    gap: 48px;
+    width: 1088px;
+    padding: 80px 0;
+}
+
+h2 {
+    color: var(--color-white);
+    font-family: var(--font-title);
+    font-size: 36px;
+    font-weight: 400;
+}
+
+.menu-container {
+    display: flex;
+    gap: 48px;
+}
+
+.card-dish {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    width: 520px;
+}
+
+.card-dish img {
+    width: 520px;
+}
+
+.dish-title {
+    display: flex;
+    justify-content: space-between;
+    padding-top: 12px;
+}
+
+.dish-title h3,
+.dish-title span,
+.review-name h3 {
+    color: var(--color-white);
+    font-family: var(--font-title);
+    font-size: 20px;
+}
+
+.dish-title span {
+    color: var(--color-yellow);
+    font-weight: 700;
+}
+
+.card-dish p,
+.card-review p {
+    color: var(--color-text);
+    font-family: var(--font-body);
+    font-size: 15px;
+    line-height: 24px;
+}
+
+/* --------------- SOBRE --------------- */
+.section-about {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    width: 1088px;
+    padding: 96px 0;
+}
+
+.about-text {
+    display: flex;
+    flex-direction: column;
+    gap: 24px;
+    width: 710px;
+}
+
+/* --------------- AVALIAÇÕES --------------- */
+.reviews-container {
+    display: flex;
+    gap: 48px;
+}
+
+.card-review {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+    width: 331px;
+}
+
+.review-user {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.review-name {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.review-name img {
+    width: 40px;
+    height: 40px;
+    border-radius: 8px;
+}
+
+.stars {
+    color: var(--color-yellow);
+    font-size: 13px;
+}
+
+/* --------------- FOOTER --------------- */
+footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    width: 1088px;
+    padding: 50px 0;
+}
+
+footer p {
+    color: var(--color-text);
+    font-family: var(--font-body);
+    font-size: 13px;
+    line-height: 24px;
+}
+
+.footer-right {
+    text-align: right;
+}
